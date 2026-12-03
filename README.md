@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2600&pause=900&color=89B4FA&center=true&vCenter=true&width=640&lines=Data+%C2%B7+Python+%C2%B7+three.js;Building+Phnom+Penh+in+3D;Streamlit+to+FastAPI;Always+shipping+something" alt="what I do" />
+
 <p>
   <img src="https://img.shields.io/badge/Phnom%20Penh-Cambodia-89b4fa?style=flat-square&labelColor=0d0d1e" />
   <a href="https://thearagithub.github.io/PhnomPenh3D/"><img src="https://img.shields.io/badge/play-PhnomPenh3D-89b4fa?style=flat-square&labelColor=0d0d1e" /></a>
@@ -109,6 +111,8 @@ sentiment models, and one browser game of my own city.
 ---
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2600&pause=900&color=89B4FA&center=true&vCenter=true&width=640&lines=Data+%C2%B7+Python+%C2%B7+three.js;Building+Phnom+Penh+in+3D;Streamlit+to+FastAPI;Always+shipping+something" alt="what I do" />
 
 <sub>Built in Phnom Penh · <a href="https://github.com/ThearaGithub">github.com/ThearaGithub</a></sub>
 
