@@ -34,13 +34,22 @@ sentiment models, and one browser game of my own city.
 ### Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ThearaGithub&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThearaGithub&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ThearaGithub&theme=tokyonight" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ThearaGithub&theme=tokyonight" />
 </p>
 
 <p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThearaGithub&hide_border=true&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=ThearaGithub&hide_border=true&theme=tokyonight" />
 </p>
+
+<details>
+<summary>More</summary>
+
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ThearaGithub&theme=tokyonight" />
+</p>
+
+</details>
 
 ---
 
