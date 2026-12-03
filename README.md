@@ -1,4 +1,4 @@
-<a href="https://thearagithub.github.io/PhnomPenh3D/"><img src="hero.png" alt="Central Phnom Penh in 3D" width="100%" /></a>
+<img src="banner.svg" alt="Theara, Phnom Penh, Cambodia" width="100%" />
 
 <div align="center">
 
@@ -89,14 +89,9 @@ sentiment models, and one browser game of my own city.
   <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ThearaGithub&theme=tokyonight" />
 </p>
 
-<details>
-<summary>More</summary>
-
 <p>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ThearaGithub&theme=tokyonight" />
 </p>
-
-</details>
 
 ---
 
