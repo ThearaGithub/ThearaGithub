@@ -3,7 +3,8 @@ name: 3D Contribution Graph
 on:
   schedule:
     - cron: "37 2 * * *"
-  workflow_dispatch
+  workflow_dispatch:
+
 jobs:
   build:
     runs-on: ubuntu-latest
