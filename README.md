@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=800&color=89B4FA&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Theara;I+build+things+for+the+web;Data+%C2%B7+Python+%C2%B7+three.js;Phnom+Penh%2C+Cambodia" alt="Hi, I'm Theara" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=800&color=89B4FA&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Theara;I+build+things+for+the+web;Data+%C2%B7+Python+%C2%B7+three.js;Phnom+Penh%2C+Cambodia" alt="Hi, I'm Theara" />
 
 <p>
   <img src="https://img.shields.io/badge/Phnom%20Penh-Cambodia-89b4fa?style=flat-square&labelColor=0d0d1e" />
@@ -87,10 +87,6 @@ sentiment models, and one browser game of my own city.
 <p>
   <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ThearaGithub&theme=tokyonight" />
   <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ThearaGithub&theme=tokyonight" />
-</p>
-
-<p>
-  <img height="160" src="https://streak-stats.demolab.com/?user=ThearaGithub&hide_border=true&theme=tokyonight" />
 </p>
 
 <details>
