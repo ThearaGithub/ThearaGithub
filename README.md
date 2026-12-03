@@ -17,10 +17,10 @@
 ### About
 
 I'm a student in Phnom Penh who likes turning data and 3D geometry into things people can actually click on.
-Most of what's here is coursework grown into real projects — Streamlit apps, FastAPI services,
+Most of what's here is coursework grown into real projects: Streamlit apps, FastAPI services,
 sentiment models, and one browser game of my own city.
 
-- 🔭 Currently: **PhnomPenh3D** — central Phnom Penh rebuilt from OpenStreetMap and flyable in the browser
+- 🔭 Currently: **PhnomPenh3D**, central Phnom Penh rebuilt from OpenStreetMap and flyable in the browser
 - 🌱 Learning: data mining, ML pipelines, and a bit too much three.js
 - ⚡ Fun fact: I run a custom GNOME-style top bar on Windows
 
@@ -44,7 +44,7 @@ sentiment models, and one browser game of my own city.
   <img src="https://opengraph.githubassets.com/1/ThearaGithub/PhnomPenh3D" width="100%" />
 </a>
 
-**PhnomPenh3D** — central Phnom Penh rebuilt from OpenStreetMap geometry and flyable in the browser.
+**PhnomPenh3D**: central Phnom Penh rebuilt from OpenStreetMap geometry and flyable in the browser.
 [play ↗](https://thearagithub.github.io/PhnomPenh3D/)
 
 </td>
@@ -54,7 +54,7 @@ sentiment models, and one browser game of my own city.
   <img src="https://opengraph.githubassets.com/1/ThearaGithub/Online-Shop-System" width="100%" />
 </a>
 
-**Online-Shop-System** — phone shop website: full storefront in JavaScript.
+**Online-Shop-System**: phone shop website: full storefront in JavaScript.
 
 </td>
 </tr>
@@ -65,7 +65,7 @@ sentiment models, and one browser game of my own city.
   <img src="https://opengraph.githubassets.com/1/ThearaGithub/MoodFlix" width="100%" />
 </a>
 
-**MoodFlix** — mood-based movie recommender, Streamlit + MovieLens.
+**MoodFlix**: mood-based movie recommender, Streamlit + MovieLens.
 
 </td>
 <td>
@@ -74,7 +74,7 @@ sentiment models, and one browser game of my own city.
   <img src="https://opengraph.githubassets.com/1/ThearaGithub/DataMining-Khmer-Sentiment" width="100%" />
 </a>
 
-**Khmer Sentiment** — 3-class sentiment on Khmer social media, TF-IDF + linear models.
+**Khmer Sentiment**: 3-class sentiment on Khmer social media, TF-IDF + linear models.
 
 </td>
 </tr>
