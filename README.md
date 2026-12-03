@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=800&color=89B4FA&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Theara;I+build+things+for+the+web;Data+%C2%B7+Python+%C2%B7+three.js;Phnom+Penh%2C+Cambodia" alt="Hi, I'm Theara" />
-
 <p>
   <img src="https://img.shields.io/badge/Phnom%20Penh-Cambodia-89b4fa?style=flat-square&labelColor=0d0d1e" />
   <a href="https://thearagithub.github.io/PhnomPenh3D/"><img src="https://img.shields.io/badge/play-PhnomPenh3D-89b4fa?style=flat-square&labelColor=0d0d1e" /></a>
