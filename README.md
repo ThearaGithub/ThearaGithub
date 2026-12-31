@@ -21,6 +21,8 @@
 Data Science & Engineering student at **Royal University of Phnom Penh**.
 I turn data, models, and Linux configs into things people can click on, use, and even rice.
 
+Portfolio: [thearagithub.github.io](https://thearagithub.github.io/)
+
 <p>
   <img src="https://img.shields.io/badge/data%20science-Khmer%20Sentiment%20%2B%20MLflow-4F7A2A?style=flat-square&labelColor=2D2418" />
   <img src="https://img.shields.io/badge/%F0%9F%90%A7%20rice-Ubuntu%20%2B%20Hyprland%20%2B%20Caelestia-7C5A9E?style=flat-square&labelColor=2D2418" />
