@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Theara, Phnom Penh, Cambodia">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0d0d1e"/>
-      <stop offset="0.55" stop-color="#101528"/>
-      <stop offset="1" stop-color="#0d0d1e"/>
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="0.55" stop-color="#f8f0e2"/>
+      <stop offset="1" stop-color="#f1e6d2"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.18" cy="1" r="0.9">
-      <stop offset="0" stop-color="#89b4fa" stop-opacity="0.32"/>
-      <stop offset="0.45" stop-color="#89b4fa" stop-opacity="0.08"/>
-      <stop offset="1" stop-color="#89b4fa" stop-opacity="0"/>
+      <stop offset="0" stop-color="#d99a3a" stop-opacity="0.22"/>
+      <stop offset="0.45" stop-color="#d99a3a" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#d99a3a" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glow2" cx="0.92" cy="0.05" r="0.7">
-      <stop offset="0" stop-color="#74c7ec" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#74c7ec" stop-opacity="0"/>
+      <stop offset="0" stop-color="#8f9f4e" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#8f9f4e" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#89b4fa" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#89b4fa" stop-opacity="0"/>
+      <stop offset="0" stop-color="#a8620b" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#a8620b" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="tower" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1b2a4d"/>
-      <stop offset="1" stop-color="#121a31"/>
+      <stop offset="0" stop-color="#eadbc0"/>
+      <stop offset="1" stop-color="#dcc8a6"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0v40" fill="none" stroke="#89b4fa" stroke-opacity="0.07" stroke-width="1"/>
+      <path d="M40 0H0v40" fill="none" stroke="#a8620b" stroke-opacity="0.075" stroke-width="1"/>
     </pattern>
   </defs>
 
@@ -32,7 +32,7 @@
   <rect width="1280" height="320" fill="url(#glow)"/>
   <rect width="1280" height="320" fill="url(#glow2)"/>
 
-  <g fill="url(#tower)" stroke="#2a3a63" stroke-width="1">
+  <g fill="url(#tower)" stroke="#c9b38d" stroke-width="1">
     <rect x="40"  y="266" width="48" height="54"/>
     <rect x="96"  y="244" width="34" height="76"/>
     <rect x="138" y="272" width="58" height="48"/>
@@ -60,7 +60,7 @@
     <rect x="1206" y="268" width="34" height="52"/>
   </g>
 
-  <g fill="#89b4fa" opacity="0.55">
+  <g fill="#a8620b" opacity="0.6">
     <rect x="96"  y="244" width="34" height="2"/>
     <rect x="300" y="236" width="38" height="2"/>
     <rect x="384" y="248" width="50" height="2"/>
@@ -70,13 +70,13 @@
     <rect x="1058" y="234" width="30" height="2"/>
   </g>
 
-  <text x="640" y="132" text-anchor="middle" fill="#cdd6f4"
+  <text x="640" y="132" text-anchor="middle" fill="#2d2418"
         font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif"
         font-size="82" font-weight="700" letter-spacing="20">THEARA</text>
 
-  <rect x="596" y="158" width="88" height="2" fill="#89b4fa" opacity="0.75"/>
+  <rect x="596" y="158" width="88" height="2" fill="#a8620b" opacity="0.8"/>
 
-  <text x="640" y="192" text-anchor="middle" fill="#89b4fa"
+  <text x="640" y="192" text-anchor="middle" fill="#a8620b"
         font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif"
         font-size="13" font-weight="600" letter-spacing="9">PHNOM PENH &#183; CAMBODIA</text>
 
