@@ -5,10 +5,10 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=A8620B&center=true&vCenter=true&width=700&lines=Data+%C2%B7+Python+%C2%B7+Linux+%C2%B7+three.js;Building+Phnom+Penh+in+3D;Ricing+Linux+with+Caelestia;Streamlit+to+FastAPI;Always+shipping+something" alt="what I do" />
 
 <p>
-  <img src="https://img.shields.io/badge/Phnom%20Penh-Cambodia-A8620B?style=flat-square&labelColor=F3EAD9" />
-  <a href="https://thearagithub.github.io/"><img src="https://img.shields.io/badge/portfolio-website-A8620B?style=flat-square&labelColor=F3EAD9" /></a>
-  <a href="https://thearagithub.github.io/PhnomPenh3D/"><img src="https://img.shields.io/badge/play-PhnomPenh3D-A8620B?style=flat-square&labelColor=F3EAD9" /></a>
-  <a href="https://github.com/ThearaGithub/caelestia-dotfiles"><img src="https://img.shields.io/badge/rice-Caelestia%20dotfiles-7C5A9E?style=flat-square&labelColor=F3EAD9" /></a>
+  <img src="https://img.shields.io/badge/Phnom%20Penh-Cambodia-A8620B?style=flat-square&labelColor=2D2418" />
+  <a href="https://thearagithub.github.io/"><img src="https://img.shields.io/badge/portfolio-website-A8620B?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://thearagithub.github.io/PhnomPenh3D/"><img src="https://img.shields.io/badge/play-PhnomPenh3D-A8620B?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/caelestia-dotfiles"><img src="https://img.shields.io/badge/rice-Caelestia%20dotfiles-7C5A9E?style=flat-square&labelColor=2D2418" /></a>
   <img src="https://komarev.com/ghpvc/?username=ThearaGithub&style=flat-square&color=A8620B&label=visitors" />
 </p>
 
@@ -22,9 +22,9 @@ Data Science & Engineering student at **Royal University of Phnom Penh**.
 I turn data, geometry, and Linux configs into things people can click on, use, and even rice.
 
 <p>
-  <img src="https://img.shields.io/badge/%F0%9F%94%AD%20building-PhnomPenh3D%20%2B%20EduRisk-A8620B?style=flat-square&labelColor=F3EAD9" />
-  <img src="https://img.shields.io/badge/%F0%9F%90%A7%20rice-Ubuntu%20%2B%20Hyprland%20%2B%20Caelestia-7C5A9E?style=flat-square&labelColor=F3EAD9" />
-  <img src="https://img.shields.io/badge/%F0%9F%8C%B1%20learning-ML%20pipelines%20%2B%20data%20mining-4F7A2A?style=flat-square&labelColor=F3EAD9" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%AD%20building-PhnomPenh3D%20%2B%20EduRisk-A8620B?style=flat-square&labelColor=2D2418" />
+  <img src="https://img.shields.io/badge/%F0%9F%90%A7%20rice-Ubuntu%20%2B%20Hyprland%20%2B%20Caelestia-7C5A9E?style=flat-square&labelColor=2D2418" />
+  <img src="https://img.shields.io/badge/%F0%9F%8C%B1%20learning-ML%20pipelines%20%2B%20data%20mining-4F7A2A?style=flat-square&labelColor=2D2418" />
 </p>
 
 ---
@@ -103,22 +103,22 @@ I turn data, geometry, and Linux configs into things people can click on, use, a
 ### More on GitHub
 
 <p align="center">
-  <a href="https://github.com/ThearaGithub/DataMining-Khmer-Sentiment"><img src="https://img.shields.io/badge/Khmer%20Sentiment-TF--IDF%20%2B%20linear%20models-7C5A9E?style=flat-square&labelColor=F3EAD9" /></a>
-  <a href="https://github.com/ThearaGithub/EduRiskAnalysis-backend"><img src="https://img.shields.io/badge/EduRisk-Backend-A8620B?style=flat-square&labelColor=F3EAD9" /></a>
-  <a href="https://github.com/ThearaGithub/EduRiskAnalysis-frontend"><img src="https://img.shields.io/badge/EduRisk-Frontend-A8620B?style=flat-square&labelColor=F3EAD9" /></a>
+  <a href="https://github.com/ThearaGithub/DataMining-Khmer-Sentiment"><img src="https://img.shields.io/badge/Khmer%20Sentiment-TF--IDF%20%2B%20linear%20models-7C5A9E?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/EduRiskAnalysis-backend"><img src="https://img.shields.io/badge/EduRisk-Backend-A8620B?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/EduRiskAnalysis-frontend"><img src="https://img.shields.io/badge/EduRisk-Frontend-A8620B?style=flat-square&labelColor=2D2418" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThearaGithub/dss301-chili-midterm"><img src="https://img.shields.io/badge/Chili-Midterm-B45A1E?style=flat-square&labelColor=F3EAD9" /></a>
-  <a href="https://github.com/ThearaGithub/dss301-chili-final-project"><img src="https://img.shields.io/badge/Chili-Final%20Project-B45A1E?style=flat-square&labelColor=F3EAD9" /></a>
-  <a href="https://github.com/ThearaGithub/WallPopup"><img src="https://img.shields.io/badge/WallPopup-Windows%20picker-4F7A2A?style=flat-square&labelColor=F3EAD9" /></a>
-  <a href="https://github.com/ThearaGithub/iOSCalc"><img src="https://img.shields.io/badge/iOSCalc-C%23%20WPF-4F7A2A?style=flat-square&labelColor=F3EAD9" /></a>
+  <a href="https://github.com/ThearaGithub/dss301-chili-midterm"><img src="https://img.shields.io/badge/Chili-Midterm-B45A1E?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/dss301-chili-final-project"><img src="https://img.shields.io/badge/Chili-Final%20Project-B45A1E?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/WallPopup"><img src="https://img.shields.io/badge/WallPopup-Windows%20picker-4F7A2A?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/iOSCalc"><img src="https://img.shields.io/badge/iOSCalc-C%23%20WPF-4F7A2A?style=flat-square&labelColor=2D2418" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThearaGithub/mlflow-exact-stack-v2"><img src="https://img.shields.io/badge/MLflow-Exact%20Stack-2A7F9E?style=flat-square&labelColor=F3EAD9" /></a>
-  <a href="https://github.com/ThearaGithub/Online-Shop-System"><img src="https://img.shields.io/badge/Online%20Shop-JavaScript-A8527A?style=flat-square&labelColor=F3EAD9" /></a>
-  <a href="https://github.com/ThearaGithub/ThearaGithub.github.io"><img src="https://img.shields.io/badge/Portfolio-website-A8620B?style=flat-square&labelColor=F3EAD9" /></a>
+  <a href="https://github.com/ThearaGithub/mlflow-exact-stack-v2"><img src="https://img.shields.io/badge/MLflow-Exact%20Stack-2A7F9E?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/Online-Shop-System"><img src="https://img.shields.io/badge/Online%20Shop-JavaScript-A8527A?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/ThearaGithub.github.io"><img src="https://img.shields.io/badge/Portfolio-website-A8620B?style=flat-square&labelColor=2D2418" /></a>
 </p>
 
 ---
