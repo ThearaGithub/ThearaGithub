@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Chili Final Project">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/><stop offset="0.58" stop-color="#f7efdf"/><stop offset="1" stop-color="#f2e7d4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.86" cy="0.26" r="0.55">
+      <stop offset="0" stop-color="#4f7a2a" stop-opacity="0.13"/><stop offset="1" stop-color="#4f7a2a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a8620b" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f7a2a"/><stop offset="1" stop-color="#4f7a2a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" rx="36" fill="url(#bg)"/>
+  <rect width="1200" height="600" rx="36" fill="url(#grid)"/>
+  <rect width="1200" height="600" rx="36" fill="url(#glow)"/>
+  <rect x="36" y="36" width="1128" height="528" rx="24" fill="none" stroke="#d9c7a7" stroke-opacity="0.8"/>
+  <rect x="72" y="76" width="64" height="5" rx="2.5" fill="#4f7a2a"/>
+  <text x="72" y="126" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="22" fill="#8d7f68">github.com/ThearaGithub/dss301-chili-final-project</text>
+  <text x="1152" y="126" text-anchor="end" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="18" letter-spacing="2" fill="#4f7a2a">PYTHON · MODELING · DATA</text>
+  <text x="72" y="226" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#2d2418">Chili Final Project</text>
+  <text x="72" y="302" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="29" fill="#625640">Young chili fruit count prediction</text>
+  <text x="72" y="344" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="29" fill="#625640">at 60 DAT (DSS301 final, Group 5).</text>
+  <rect x="72" y="438" width="124" height="46" rx="23" fill="#4f7a2a" fill-opacity="0.10" stroke="#4f7a2a" stroke-opacity="0.35"/><text x="134" y="468" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#4f7a2a">Python</text>
+    <rect x="210" y="438" width="152" height="46" rx="23" fill="#4f7a2a" fill-opacity="0.10" stroke="#4f7a2a" stroke-opacity="0.35"/><text x="286" y="468" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#4f7a2a">Modeling</text>
+    <rect x="376" y="438" width="208" height="46" rx="23" fill="#4f7a2a" fill-opacity="0.10" stroke="#4f7a2a" stroke-opacity="0.35"/><text x="480" y="468" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#4f7a2a">Data Science</text>
+  <text x="72" y="538" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#4f7a2a">View project  →</text>
+  <g opacity="0.9" fill="none" stroke="#4f7a2a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1090 468V292"/>
+<path d="M1090 352C1058 350 1030 330 1018 302C1052 296 1082 312 1090 352Z" fill="#4f7a2a" fill-opacity="0.12"/>
+<path d="M1090 402C1122 400 1150 380 1162 352C1128 346 1098 362 1090 402Z" fill="#4f7a2a" fill-opacity="0.12"/>
+<path d="M1056 350c4 26 12 50 22 70M1122 402c-4 22-12 40-24 56" stroke-width="2.6"/>
+<path d="M934 468h236" stroke-dasharray="5 10" opacity="0.5"/>
+<circle cx="964" cy="332" r="5" fill="#4f7a2a"/><circle cx="950" cy="390" r="4" fill="#4f7a2a"/>
+</g>
+  <rect x="72" y="566" width="1056" height="2" fill="url(#line)" opacity="0.5"/>
+</svg>

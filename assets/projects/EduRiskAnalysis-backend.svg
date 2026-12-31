@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="EduRisk Analytics">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/><stop offset="0.58" stop-color="#f7efdf"/><stop offset="1" stop-color="#f2e7d4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.86" cy="0.26" r="0.55">
+      <stop offset="0" stop-color="#a8620b" stop-opacity="0.13"/><stop offset="1" stop-color="#a8620b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a8620b" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8620b"/><stop offset="1" stop-color="#a8620b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" rx="36" fill="url(#bg)"/>
+  <rect width="1200" height="600" rx="36" fill="url(#grid)"/>
+  <rect width="1200" height="600" rx="36" fill="url(#glow)"/>
+  <rect x="36" y="36" width="1128" height="528" rx="24" fill="none" stroke="#d9c7a7" stroke-opacity="0.8"/>
+  <rect x="72" y="76" width="64" height="5" rx="2.5" fill="#a8620b"/>
+  <text x="72" y="126" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="22" fill="#8d7f68">github.com/ThearaGithub/EduRiskAnalysis-backend</text>
+  <text x="1152" y="126" text-anchor="end" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="18" letter-spacing="2" fill="#a8620b">FASTAPI · STREAMLIT · PYTHON</text>
+  <text x="72" y="226" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#2d2418">EduRisk Analytics</text>
+  <text x="72" y="302" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="29" fill="#625640">Student risk analytics with a FastAPI</text>
+  <text x="72" y="344" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="29" fill="#625640">backend and a Streamlit frontend.</text>
+  <rect x="72" y="438" width="138" height="46" rx="23" fill="#a8620b" fill-opacity="0.10" stroke="#a8620b" stroke-opacity="0.35"/><text x="141" y="468" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#a8620b">FastAPI</text>
+    <rect x="224" y="438" width="166" height="46" rx="23" fill="#a8620b" fill-opacity="0.10" stroke="#a8620b" stroke-opacity="0.35"/><text x="307" y="468" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#a8620b">Streamlit</text>
+    <rect x="404" y="438" width="96" height="46" rx="23" fill="#a8620b" fill-opacity="0.10" stroke="#a8620b" stroke-opacity="0.35"/><text x="452" y="468" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#a8620b">REST</text>
+  <text x="72" y="538" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#a8620b">View project  →</text>
+  <g opacity="0.9" fill="none" stroke="#a8620b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="936" y="300" width="216" height="152" rx="18"/><path d="M936 334h216"/>
+<circle cx="958" cy="317" r="4" fill="#a8620b"/><circle cx="974" cy="317" r="4" fill="#a8620b"/>
+<path d="M980 418v-30M1016 418v-50M1052 418v-24M1088 418v-64" stroke-width="13"/>
+<path d="M962 430h164" stroke-opacity="0.45"/><path d="M1128 366l14 14 26-32" stroke-width="4"/>
+</g>
+  <rect x="72" y="566" width="1056" height="2" fill="url(#line)" opacity="0.5"/>
+</svg>
