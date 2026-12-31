@@ -67,15 +67,15 @@ I turn data, geometry, and Linux configs into things people can click on, use, a
 <tr>
 <td>
 
-<a href="https://github.com/ThearaGithub/GnomeBar">
-  <img src="assets/projects/gnomebar.svg" width="100%" alt="GnomeBar" />
+<a href="https://github.com/ThearaGithub/mlflow-exact-stack-v2">
+  <img src="assets/projects/mlflow-exact-stack-v2.svg" width="100%" alt="MLflow Exact Stack" />
 </a>
 
 </td>
 <td>
 
-<a href="https://github.com/ThearaGithub/TSA301-M1-G5-MekongFlow">
-  <img src="assets/projects/TSA301-M1-G5-MekongFlow.svg" width="100%" alt="MekongFlow" />
+<a href="https://github.com/ThearaGithub/dss301-chili-midterm">
+  <img src="assets/projects/dss301-chili-midterm.svg" width="100%" alt="Chili Midterm" />
 </a>
 
 </td>
@@ -83,15 +83,15 @@ I turn data, geometry, and Linux configs into things people can click on, use, a
 <tr>
 <td>
 
-<a href="https://github.com/ThearaGithub/smart-food-ordering">
-  <img src="assets/projects/smart-food-ordering.svg" width="100%" alt="Smart Food Ordering" />
+<a href="https://github.com/ThearaGithub/TSA301-M1-G5-MekongFlow">
+  <img src="assets/projects/TSA301-M1-G5-MekongFlow.svg" width="100%" alt="MekongFlow" />
 </a>
 
 </td>
 <td>
 
-<a href="https://github.com/ThearaGithub/MoodFlix">
-  <img src="assets/projects/MoodFlix.svg" width="100%" alt="MoodFlix" />
+<a href="https://github.com/ThearaGithub/smart-food-ordering">
+  <img src="assets/projects/smart-food-ordering.svg" width="100%" alt="Smart Food Ordering" />
 </a>
 
 </td>
@@ -109,14 +109,13 @@ I turn data, geometry, and Linux configs into things people can click on, use, a
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThearaGithub/dss301-chili-midterm"><img src="https://img.shields.io/badge/Chili-Midterm-B45A1E?style=flat-square&labelColor=2D2418" /></a>
   <a href="https://github.com/ThearaGithub/dss301-chili-final-project"><img src="https://img.shields.io/badge/Chili-Final%20Project-B45A1E?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/MoodFlix"><img src="https://img.shields.io/badge/MoodFlix-Streamlit%20recommender-A8527A?style=flat-square&labelColor=2D2418" /></a>
   <a href="https://github.com/ThearaGithub/WallPopup"><img src="https://img.shields.io/badge/WallPopup-Windows%20picker-4F7A2A?style=flat-square&labelColor=2D2418" /></a>
   <a href="https://github.com/ThearaGithub/iOSCalc"><img src="https://img.shields.io/badge/iOSCalc-C%23%20WPF-4F7A2A?style=flat-square&labelColor=2D2418" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ThearaGithub/mlflow-exact-stack-v2"><img src="https://img.shields.io/badge/MLflow-Exact%20Stack-2A7F9E?style=flat-square&labelColor=2D2418" /></a>
   <a href="https://github.com/ThearaGithub/Online-Shop-System"><img src="https://img.shields.io/badge/Online%20Shop-JavaScript-A8527A?style=flat-square&labelColor=2D2418" /></a>
   <a href="https://github.com/ThearaGithub/ThearaGithub.github.io"><img src="https://img.shields.io/badge/Portfolio-website-A8620B?style=flat-square&labelColor=2D2418" /></a>
 </p>
