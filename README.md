@@ -58,6 +58,22 @@ I turn data, models, and Linux configs into things people can click on, use, and
 </td>
 <td width="50%">
 
+<a href="https://github.com/ThearaGithub/DataMining-Khmer-Sentiment">
+  <img src="assets/projects/DataMining-Khmer-Sentiment.svg" width="100%" alt="Khmer Sentiment" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td>
+
+<a href="https://github.com/ThearaGithub/EduRiskAnalysis-backend">
+  <img src="assets/projects/EduRiskAnalysis-backend.svg" width="100%" alt="EduRisk Analytics" />
+</a>
+
+</td>
+<td>
+
 <a href="https://github.com/ThearaGithub/dss301-chili-midterm">
   <img src="assets/projects/dss301-chili-midterm.svg" width="100%" alt="Chili Midterm" />
 </a>
@@ -67,20 +83,11 @@ I turn data, models, and Linux configs into things people can click on, use, and
 <tr>
 <td>
 
-<a href="https://github.com/ThearaGithub/DataMining-Khmer-Sentiment">
-  <img src="assets/projects/DataMining-Khmer-Sentiment.svg" width="100%" alt="Khmer Sentiment" />
+<a href="https://github.com/ThearaGithub/dss301-chili-final-project">
+  <img src="assets/projects/dss301-chili-final-project.svg" width="100%" alt="Chili Final Project" />
 </a>
 
 </td>
-<td>
-
-<a href="https://github.com/ThearaGithub/EduRiskAnalysis-backend">
-  <img src="assets/projects/EduRiskAnalysis-backend.svg" width="100%" alt="EduRisk Analytics" />
-</a>
-
-</td>
-</tr>
-<tr>
 <td>
 
 <a href="https://github.com/ThearaGithub/TSA301-M1-G5-MekongFlow">
@@ -88,19 +95,12 @@ I turn data, models, and Linux configs into things people can click on, use, and
 </a>
 
 </td>
-<td>
-
-<a href="https://github.com/ThearaGithub/dss301-chili-final-project">
-  <img src="assets/projects/dss301-chili-final-project.svg" width="100%" alt="Chili Final Project" />
-</a>
-
-</td>
 </tr>
 <tr>
 <td>
 
-<a href="https://github.com/ThearaGithub/Online-Shop-System">
-  <img src="assets/projects/Online-Shop-System.svg" width="100%" alt="Online Shop System" />
+<a href="https://github.com/ThearaGithub/MoodFlix">
+  <img src="assets/projects/MoodFlix.svg" width="100%" alt="MoodFlix" />
 </a>
 
 </td>
@@ -115,15 +115,15 @@ I turn data, models, and Linux configs into things people can click on, use, and
 <tr>
 <td>
 
-<a href="https://github.com/ThearaGithub/caelestia-dotfiles">
-  <img src="assets/projects/caelestia-dotfiles.svg" width="100%" alt="Caelestia Dotfiles" />
+<a href="https://github.com/ThearaGithub/Online-Shop-System">
+  <img src="assets/projects/Online-Shop-System.svg" width="100%" alt="Online Shop System" />
 </a>
 
 </td>
 <td>
 
-<a href="https://github.com/ThearaGithub/MoodFlix">
-  <img src="assets/projects/MoodFlix.svg" width="100%" alt="MoodFlix" />
+<a href="https://github.com/ThearaGithub/caelestia-dotfiles">
+  <img src="assets/projects/caelestia-dotfiles.svg" width="100%" alt="Caelestia Dotfiles" />
 </a>
 
 </td>
@@ -135,8 +135,15 @@ I turn data, models, and Linux configs into things people can click on, use, and
 ### More on GitHub
 
 <p align="center">
-  <a href="https://github.com/ThearaGithub/WallPopup"><img src="https://img.shields.io/badge/WallPopup-Windows%20picker-4F7A2A?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/EduRiskAnalysis-frontend"><img src="https://img.shields.io/badge/EduRisk-Frontend-A8620B?style=flat-square&labelColor=2D2418" /></a>
   <a href="https://github.com/ThearaGithub/iOSCalc"><img src="https://img.shields.io/badge/iOSCalc-C%23%20WPF-4F7A2A?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/iOS-Calculator"><img src="https://img.shields.io/badge/iOS%20Calculator-Web-A8527A?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/dss301-rice"><img src="https://img.shields.io/badge/Rice%20Crop%20Analysis-DSS301-4F7A2A?style=flat-square&labelColor=2D2418" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ThearaGithub/WallPopup"><img src="https://img.shields.io/badge/WallPopup-Windows%20picker-4F7A2A?style=flat-square&labelColor=2D2418" /></a>
+  <a href="https://github.com/ThearaGithub/GnomeBar"><img src="https://img.shields.io/badge/GnomeBar-C%23%20WPF-4F7A2A?style=flat-square&labelColor=2D2418" /></a>
   <a href="https://github.com/ThearaGithub/ThearaGithub.github.io"><img src="https://img.shields.io/badge/Portfolio-website-A8620B?style=flat-square&labelColor=2D2418" /></a>
 </p>
 
